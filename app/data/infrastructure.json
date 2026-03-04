@@ -1,0 +1,65 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Tarbela Dam",
+                "type": "dam",
+                "storage": "6.04 MAF"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    72.6189,
+                    34.0874
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Mangla Dam",
+                "type": "dam",
+                "storage": "7.39 MAF"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    73.6450,
+                    33.1481
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Sukkur Barrage",
+                "type": "barrage",
+                "canals": 7
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    68.8525,
+                    27.6897
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Kotri Barrage",
+                "type": "barrage",
+                "canals": 4
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    68.3761,
+                    25.4372
+                ]
+            }
+        }
+    ]
+}
